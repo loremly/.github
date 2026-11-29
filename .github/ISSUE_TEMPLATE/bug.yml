@@ -1,0 +1,32 @@
+name: Bug report
+description: Something gave the wrong output or broke.
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - npm package (import from code)
+        - CLI (npx loremly)
+        - Website (loremly.com)
+        - REST API
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the code, command or URL you used, and any error output.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: loremly version
+      description: Run `npx loremly --version`. Not needed for the website.
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime
+      placeholder: Node 22, Bun 1.2, Chrome 131…

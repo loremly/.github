@@ -1,0 +1,16 @@
+name: Feature request
+description: A new word theme, preset, output format, image style or option.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+      description: What should it do, and what would you use it for?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: The code or command you'd like to write, and the output you'd expect.

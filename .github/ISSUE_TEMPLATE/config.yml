@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/loremly/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, not in a public issue.
+  - name: Just need placeholder text?
+    url: https://www.loremly.com
+    about: Use the generator on loremly.com, no issue needed.
